@@ -1,0 +1,18 @@
+<body>
+  <h1> My Personal Introduction </h1>
+  </body>
+<style>
+  body{
+    background-color: #0F1E2B;}
+  h1 {
+    color: #977C58;}
+  body {
+    color: #F1D3C4;}
+</style>
+</head>
+<body>
+My name is Dennis
+<p> am a high school student. I enjoy football and weightlifting. If i have time I like to play video games and go to the gym.
+</p>
+</body>
+</html>
